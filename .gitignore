@@ -2,5 +2,13 @@ node_modules
 .next
 out
 dist
-coverage
+build
+.DS_Store
+*.local
+.env*
 tsconfig.tsbuildinfo
+.vercel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dev-server.log
